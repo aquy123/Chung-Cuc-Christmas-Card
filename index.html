@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giáng Sinh - Chung Cực</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a472a 0%, #0f2922 50%, #1a1a2e 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .snowflake {
+            position: fixed;
+            top: -10px;
+            z-index: 1;
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 1.5em;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+            }
+        }
+
+        .card-container {
+            position: relative;
+            z-index: 10;
+            max-width: 800px;
+            width: 100%;
+        }
+
+        .card {
+            background: linear-gradient(135deg, #2d1b1b 0%, #1a1a1a 100%);
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5),
+                        0 0 40px rgba(212, 175, 55, 0.2);
+            overflow: hidden;
+            border: 2px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .card-header {
+            background: linear-gradient(135deg, #c41e3a 0%, #8b0000 100%);
+            padding: 40px 30px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card-header::before {
+            content: "❄️ ✨ 🎄 ✨ ❄️";
+            position: absolute;
+            top: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 1.2em;
+            opacity: 0.6;
+        }
+
+        .card-header h1 {
+            color: #fff;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .card-header .emoji {
+            font-size: 3em;
+            margin: 10px 0;
+        }
+
+        .guild-name {
+            color: #d4af37;
+            font-size: 1.8em;
+            font-weight: bold;
+            margin-top: 15px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            letter-spacing: 3px;
+        }
+
+        .guild-subtitle {
+            color: #ffd700;
+            font-size: 1em;
+            margin-top: 5px;
+            font-style: italic;
+        }
+
+        .card-body {
+            padding: 40px 35px;
+            color: #e0e0e0;
+            line-height: 2;
+            font-size: 1.1em;
+        }
+
+        .card-body p {
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .highlight {
+            color: #d4af37;
+            font-weight: bold;
+        }
+
+        .emphasis {
+            background: linear-gradient(135deg, rgba(196, 30, 58, 0.2), rgba(212, 175, 55, 0.2));
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #d4af37;
+            margin: 25px 0;
+        }
+
+        .card-footer {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d1b1b 100%);
+            padding: 30px;
+            text-align: right;
+            border-top: 2px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .signature {
+            color: #d4af37;
+            font-size: 1.5em;
+            font-weight: bold;
+            font-style: italic;
+        }
+
+        .decoration {
+            text-align: center;
+            margin: 20px 0;
+            font-size: 1.5em;
+        }
+
+        @media (max-width: 768px) {
+            .card-header h1 {
+                font-size: 1.8em;
+            }
+            
+            .guild-name {
+                font-size: 1.4em;
+            }
+            
+            .card-body {
+                padding: 25px 20px;
+                font-size: 1em;
+            }
+        }
+
+        .shine {
+            animation: shine 3s infinite;
+        }
+
+        @keyframes shine {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.6; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Snowflakes -->
+    <div class="snowflake" style="left: 10%; animation-duration: 10s; animation-delay: 0s;">❄</div>
+    <div class="snowflake" style="left: 20%; animation-duration: 12s; animation-delay: 1s;">❅</div>
+    <div class="snowflake" style="left: 30%; animation-duration: 8s; animation-delay: 2s;">❄</div>
+    <div class="snowflake" style="left: 40%; animation-duration: 14s; animation-delay: 0.5s;">❆</div>
+    <div class="snowflake" style="left: 50%; animation-duration: 11s; animation-delay: 1.5s;">❄</div>
+    <div class="snowflake" style="left: 60%; animation-duration: 9s; animation-delay: 0.8s;">❅</div>
+    <div class="snowflake" style="left: 70%; animation-duration: 13s; animation-delay: 2.5s;">❄</div>
+    <div class="snowflake" style="left: 80%; animation-duration: 10s; animation-delay: 1.2s;">❆</div>
+    <div class="snowflake" style="left: 90%; animation-duration: 12s; animation-delay: 0.3s;">❄</div>
+
+    <div class="card-container">
+        <div class="card">
+            <div class="card-header">
+                <h1 class="shine">🎅 Giáng Sinh 🎅</h1>
+                <div class="emoji">🎄</div>
+                <div class="guild-name">CHUNG CỰC</div>
+                <div class="guild-subtitle">終極 - Đi với nhau đến tận cùng</div>
+            </div>
+
+            <div class="card-body">
+                <p><strong>Chúc toàn thể anh em Chung Cực một mùa lễ ấm.</strong> 🎄</p>
+
+                <p>Cái tiết trời này, nó làm người ta dễ chùng. Lạnh. Tâm trạng con người nó cũng lạ.</p>
+
+                <p>Nhìn lại, đã hơn 1 năm. Nhiều anh em ở đây từ cái ngày bang chỉ là cái tên. Chúng ta đã có đủ: Vui, buồn. Và cả những va chạm, tất nhiên.</p>
+
+                <div class="emphasis">
+                    <p style="margin-bottom: 10px;">Nhưng chúng ta vẫn ở lại. Vì hai chữ <span class="highlight">"Chung Cực"</span>. Đã gọi là Chung Cực (終極), là tận cùng. Là đi với nhau cho hết con đường.</p>
+                </div>
+
+                <p>Cần anh em hiểu rõ: Có ý tưởng, phải nói. Thấy bang đang thiếu người gánh, mình làm được, thì phải lên tiếng. Đừng im lặng.</p>
+
+                <p>Nhưng phải nhớ cái gốc. <span class="highlight">Trò chơi là để vui.</span> Chung Cực phải là nơi anh em có kỷ niệm. Thấy mem mới, họ bỡ ngỡ, thì phải kéo. Phải chỉ. Ai cũng từng là lính mới. Từng phải có người giúp mới khôn ra.</p>
+
+                <div class="decoration">✨ 🎁 ⭐ 🎁 ✨</div>
+
+                <p><strong>Cuối cùng.</strong> Giáng Sinh ngoài đời. Mong anh em cũng vui vẻ. Bỏ qua được cho nhau cái gì thì bỏ qua. Ghim trong lòng cho nặng đầu.</p>
+
+                <div class="emphasis">
+                    <p style="margin-bottom: 0;"><span class="highlight">Quan trọng nhất: Sức khỏe. Phải khỏe.</span></p>
+                    <p style="margin-bottom: 0; margin-top: 15px;">Khỏe để tận hưởng. Khỏe để làm những việc mình muốn. Chấm.</p>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="signature">Khan</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
